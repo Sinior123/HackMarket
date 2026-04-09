@@ -1,0 +1,149 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background: #f5f5f5;
+}
+
+/* HEADER */
+.header {
+  background: #ffd700;
+  text-align: center;
+  padding: 15px;
+  font-size: 22px;
+  font-weight: bold;
+}
+
+/* HERO */
+.hero {
+  background: linear-gradient(to right, #000000cc, #000000aa),
+              url('https://images.unsplash.com/photo-1549921296-3a6b4b7c3c5b');
+  background-size: cover;
+  color: white;
+  padding: 50px 20px;
+  text-align: center;
+}
+
+.hero h1 {
+  font-size: 28px;
+  margin-bottom: 10px;
+}
+
+.hero p {
+  margin-bottom: 20px;
+}
+
+/* BUTTON */
+.cta-button {
+  background: #ffd700;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 25px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.cta-button:hover {
+  transform: scale(1.05);
+}
+
+/* SEARCH */
+.search-box {
+  margin-top: 15px;
+}
+
+.search-box input {
+  padding: 10px;
+  width: 60%;
+  border-radius: 20px;
+  border: none;
+}
+
+.search-box button {
+  padding: 10px 15px;
+  border: none;
+  border-radius: 20px;
+  background: #ffd700;
+}
+
+/* PRODUCTS */
+.products {
+  padding: 20px;
+}
+
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  gap: 15px;
+}
+
+.product {
+  background: white;
+  border-radius: 10px;
+  padding: 10px;
+  box-shadow: 0 5px 10px rgba(0,0,0,0.1);
+}
+
+.product img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+/* DETAIL */
+.detail-page {
+  display: none;
+  padding: 20px;
+}
+
+.back-btn {
+  margin-bottom: 10px;
+}
+
+/* POPUP */
+.popup {
+  display: none;
+  position: fixed;
+  background: rgba(0,0,0,0.6);
+  top: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.popup-content {
+  background: white;
+  padding: 20px;
+  margin: 100px auto;
+  width: 80%;
+  border-radius: 10px;
+}
+
+/* BOTTOM NAV */
+.bottom-buttons {
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+  background: white;
+  display: flex;
+  justify-content: space-around;
+  padding: 10px;
+}
+
+.bottom-buttons button {
+  background: #ffd700;
+  border: none;
+  border-radius: 50%;
+  padding: 10px;
+}
+.login-btn {
+  float: right;
+  background: black;
+  color: white;
+  border: none;
+  padding: 5px 10px;
+  border-radius: 10px;
+}

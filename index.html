@@ -1,0 +1,80 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>HackMarket</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body>
+<header class="header">
+  HackMarket
+  <button onclick="openAuth()" class="login-btn">Login</button>
+</header>
+
+<section class="hero">
+  <div class="hero-content">
+    <h1>Buy & Sell Worldwide</h1>
+    <p>Find anything you want or sell your products easily</p>
+
+    <div class="actions">
+      <button class="cta-button" onclick="openForm()">Post Product</button>
+    </div>
+
+    <div class="search-box">
+      <input type="text" id="search" placeholder="Search product...">
+      <button onclick="searchProduct()">Search</button>
+    </div>
+  </div>
+</section>
+
+<section class="products">
+  <div class="product-grid" id="productList"></div>
+</section>
+
+<div id="detailPage" class="detail-page">
+  <button class="back-btn" onclick="backHome()">⬅ Back</button>
+  <img id="dimg">
+  <h2 id="dtitle"></h2>
+  <p id="dprice"></p>
+</div>
+
+<div class="popup" id="popup">
+  <div class="popup-content">
+    <h3>Add Product</h3>
+    <input type="text" id="title" placeholder="Product Name">
+    <input type="text" id="price" placeholder="Price">
+    <input type="file" id="image">
+    <button onclick="addProduct()">Add Product</button>
+    <button onclick="closeForm()">Close</button>
+  </div>
+</div>
+
+<div class="bottom-buttons">
+  <button onclick="backHome()">🏠<span>Home</span></button>
+  <button>❓<span>Help</span></button>
+  <button>🛒<span>Cart</span></button>
+  <button onclick="openForm()">🛍️<span>Sell</span></button>
+  <button>👤<span>Profile</span></button>
+</div>
+
+<script src="modules/addProduct.js"></script>
+<script src="modules/loadProducts.js"></script>
+<script src="modules/viewProduct.js"></script>
+<script src="modules/searchProduct.js"></script>
+<script src="modules/auth.js"></script>
+
+<script>
+loadProducts();
+</script>
+<!-- AUTH POPUP -->
+<div class="popup" id="authPopup">
+...
+</div>
+
+</body>
+</html>
